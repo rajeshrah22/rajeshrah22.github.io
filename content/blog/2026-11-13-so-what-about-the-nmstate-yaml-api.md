@@ -8,8 +8,6 @@ tags = ["linux", "API", "yaml", "nmstate", "networking"]
 
 In this post I want to go into properties of the nmstate YAML schema
 and some thoughts about how we could do it in Netfyr.
-**Warning**: This might just be a bunch of BS. Be patient in reading it, and you *may*
-find something interesting. Not a promise.
 
 ## Quick Comment on Netfyr
 
